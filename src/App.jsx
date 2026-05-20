@@ -3,27 +3,27 @@ export default function BirthdayGiftBox() {
     {
       title: "Open Me 💌",
       content:
-        "Happy Birthday ❤️ Even from far away, I hope this makes you smile.",
+        "Happy Birthday ❤️ hehe. Even from far away, I hope this makes you smile :).",
     },
     {
       title: "A Memory 🌙",
       content:
-        "Remember that time we stayed up talking for hours? That’s still one of my favorite memories.",
+        "For me, the best memory was our streams, everytime. :)",
     },
     {
       title: "Why I Love You ✨",
       content:
-        "Your kindness, your strength, your laugh, and the way you make even normal days feel special.",
+        "Oh there SO many reasons but i really love you because how understanding you are and its js the best feeling <3",
     },
     {
       title: "Future Plans 🌍",
       content:
-        "One day we’ll celebrate your birthday together in person. Until then, I’ll keep making moments like this.",
+        "One day we’ll celebrate your birthday together in person yay. Until then, I’ll keep making moments like this hehe.",
     },
     {
       title: "Final Surprise 🎂",
       content:
-        "You mean a lot to me. I hope this birthday becomes one you remember warmly. ❤️",
+        "The final surprise you'll have to do something for it hehe (do as i say)",
     },
   ];
 
